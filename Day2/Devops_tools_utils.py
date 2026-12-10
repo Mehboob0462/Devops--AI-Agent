@@ -1,5 +1,6 @@
 from pathlib import Path
 from collections import Counter
+import subprocess
 
 LEVEL = ("INFO", "ERROR", "WARN")
 
@@ -36,3 +37,8 @@ text = read_log_file(path)
 result = count_log_level(text)
 
 print(result)
+
+
+def show_docker_containers():
+    return subprocess.run(["docker", "ps", "-a"], capture_output=True, text=True).stdout
+    

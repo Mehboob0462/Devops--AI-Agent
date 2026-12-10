@@ -2,7 +2,7 @@ from langchain_core.tools import tool
 from langchain.agents import create_agent
 from langchain_ollama import ChatOllama
 
-from devops_tools_utils import read_log_file, count_log_level
+from devops_tools_utils import read_log_file, count_log_level, show_docker_containers
 
 
 # LLM Configuration
@@ -23,6 +23,12 @@ def analyze_logs(path: str) -> str:
 
     return str(counts)
 
+@tool
+def get_docker_containers():
+    """
+    Show the list of Docker containers on the host machine.
+    """
+    return show_docker_containers()
 
 # Register Tools
 TOOLS = [analyze_logs]
