@@ -1,0 +1,15 @@
+2026-12-09T14:01:02.114Z [INFO]  [AuthService] Application started successfully on port 8080.
+2026-12-09T14:01:02.114Z [INFO]  [AuthService] Application started successfully on port 8080.
+2026-12-09T14:01:02.114Z [INFO]  [AuthService] Application started successfully on port 8080.
+2026-12-09T14:01:15.482Z [INFO]  [DatabasePool] Connected to primary database (latency: 12ms).
+2026-12-09T14:02:44.910Z [WARN]  [CacheManager] Redis memory usage reached 82% threshold; evicting oldest keys.
+2026-12-09T14:02:44.910Z [WARN]  [CacheManager] Redis memory usage reached 82% threshold; evicting oldest keys.
+2026-12-09T14:02:44.910Z [WARN]  [CacheManager] Redis memory usage reached 82% threshold; evicting oldest keys.
+2026-12-09T14:03:11.005Z [INFO]  [OrderController] Processing checkout request for orderId=98421, userId=4410.
+2026-12-09T14:03:11.005Z [INFO]  [OrderController] Processing checkout request for orderId=98421, userId=4410.
+2026-12-09T14:03:11.005Z [INFO]  [OrderController] Processing checkout request for orderId=98421, userId=4410.
+2026-12-09T14:03:11.005Z [INFO]  [OrderController] Processing checkout request for orderId=98421, userId=4410.
+2026-12-09T14:03:13.789Z [WARN]  [PaymentGateway] Third-party API response delayed (2450ms > 2000ms SLA).
+2026-12-09T14:04:01.332Z [ERROR] [PaymentGateway] Transaction failed for orderId=98421: Connection timeout after 5000ms.
+2026-12-09T14:04:01.335Z [ERROR] [OrderController] Checkout aborted for orderId=98421 due to upstream payment failure.
+2026-12-09T14:05:00.001Z [INFO]  [HealthCheck] Scheduled system check passed (CPU: 34%, Mem: 61%).
